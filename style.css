@@ -1,0 +1,9 @@
+body { margin: 0; background: #f6f3ea; color: #26241f; font: 18px/1.6 Georgia, serif; }
+main { max-width: 640px; margin: 0 auto; padding: 32px 20px 48px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 32px 0 6px; }
+p, ul { margin: 0 0 14px; }
+li { margin-bottom: 6px; }
+.lead { color: #5a5548; }
+a { color: #7a3e12; }
+footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #d5cdb8; font-size: 16px; overflow-wrap: anywhere; }
